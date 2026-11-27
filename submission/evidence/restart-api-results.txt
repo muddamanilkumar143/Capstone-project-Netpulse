@@ -1,0 +1,2 @@
+{"detail":"Device RTR-101 already exists"}
+HTTP 409

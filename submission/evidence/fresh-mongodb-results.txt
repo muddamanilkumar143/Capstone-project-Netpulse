@@ -1,0 +1,8 @@
+PING: {'ok': 1.0}
+DATABASE: netpulse_db
+COLLECTIONS: ['alerts', 'devices']
+RTR101 DEVICE: {'device_id': 'RTR-101', 'name': 'Branch Router', 'device_type': 'router', 'ip_address': '192.168.10.1', 'status': 'offline', 'location': None}
+RTR101 DEVICE COUNT: 1
+RTR101 ALERTS: [{'device_id': 'RTR-101', 'message': 'Device RTR-101 is offline', 'timestamp': datetime.datetime(2026, 11, 27, 9, 39, 43, 680000)}]
+RTR101 ALERT COUNT: 1
+DEVICE INDEX: {'_id_': {'v': 2, 'key': [('_id', 1)]}, 'device_id_1': {'v': 2, 'key': [('device_id', 1)], 'unique': True}}
