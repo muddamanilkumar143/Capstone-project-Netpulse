@@ -1,0 +1,18 @@
+=== HEALTH ===
+{"status":"ok"}
+=== POST RTR-SUB-101 ===
+{"device_id":"RTR-SUB-101","name":"Submission Router","device_type":"router","ip_address":"192.168.10.250","status":"online","location":null}
+HTTP 201
+=== PATCH OFFLINE FIRST ===
+{"device_id":"RTR-SUB-101","name":"Submission Router","device_type":"router","ip_address":"192.168.10.250","status":"offline","location":null}
+HTTP 200
+=== PATCH OFFLINE SECOND ===
+{"device_id":"RTR-SUB-101","name":"Submission Router","device_type":"router","ip_address":"192.168.10.250","status":"offline","location":null}
+HTTP 200
+=== ALERTS ===
+[{"device_id":"RTR-101","message":"Device RTR-101 is offline","timestamp":"2026-11-27T09:06:05.512888Z"},{"device_id":"RTR-SUB-101","message":"Device RTR-SUB-101 is offline","timestamp":"2026-11-27T09:06:25.883096Z"}]
+=== DUPLICATE POST ===
+{"detail":"Device RTR-SUB-101 already exists"}
+HTTP 409
+=== OPENAPI COUNTS ===
+paths= 5 operations= 6

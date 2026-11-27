@@ -1,0 +1,20 @@
+PING
+{'ok': 1.0}
+
+COLLECTIONS
+['alerts', 'devices']
+
+DEVICE COUNT AFTER RESTART
+1
+
+DEVICE DOCUMENT
+{'device_id': 'RTR-MONGO-101', 'name': 'MongoDB Router', 'device_type': 'router', 'ip_address': '192.168.10.101', 'status': 'offline', 'location': None}
+
+ALERT COUNT AFTER RESTART
+1
+
+ALERT DOCUMENT
+{'device_id': 'RTR-MONGO-101', 'message': 'Device RTR-MONGO-101 is offline', 'timestamp': datetime.datetime(2026, 11, 27, 9, 16, 39, 739000)}
+
+DEVICE INDEXES
+{'_id_': {'v': 2, 'key': [('_id', 1)]}, 'device_id_1': {'v': 2, 'key': [('device_id', 1)], 'unique': True}}

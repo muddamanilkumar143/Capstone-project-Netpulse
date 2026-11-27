@@ -1,0 +1,32 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>NetPulse MongoDB Evidence</title>
+<style>
+body{font-family:"Courier New",monospace;background:#101820;color:#e9f1f7;margin:0;padding:32px}
+main{max-width:1100px;margin:auto}h1{color:#69d1a1;margin-bottom:6px}.ok{color:#69d1a1}.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.panel{background:#172530;border:1px solid #34515f;border-radius:8px;padding:18px}pre{white-space:pre-wrap;color:#d9e7ef}b{color:#69d1a1}
+</style></head><body><main>
+<h1>MongoDB Evidence - NetPulse</h1>
+<p>Database: <b>netpulse_db</b> &nbsp; | &nbsp; Server: <b>127.0.0.1:27017</b> &nbsp; | &nbsp; Ping: <span class="ok">ok: 1.0</span></p>
+<div class="grid">
+<section class="panel"><h2>Collections</h2><pre>["alerts", "devices"]</pre></section>
+<section class="panel"><h2>Device Index</h2><pre>{
+  "device_id_1": {
+    "key": {"device_id": 1},
+    "unique": true
+  }
+}</pre></section>
+<section class="panel"><h2>devices Document</h2><pre>{
+  "device_id": "RTR-MONGO-101",
+  "name": "MongoDB Router",
+  "device_type": "router",
+  "ip_address": "192.168.10.101",
+  "status": "offline",
+  "location": null
+}</pre></section>
+<section class="panel"><h2>alerts Document</h2><pre>{
+  "device_id": "RTR-MONGO-101",
+  "message": "Device RTR-MONGO-101 is offline",
+  "timestamp": "2026-11-27T09:16:39.739Z"
+}</pre></section>
+</div>
+<section class="panel" style="margin-top:16px"><h2>Persistence Verification</h2><pre>Device count: <b>1</b>   Alert count: <b>1</b>   Status after uvicorn restart: <b>offline</b></pre></section>
+</main></body></html>
